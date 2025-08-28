@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1,
+        "userIds": [
+            1
+        ],
+        "classesId": [
+            1,
+            2
+        ],
+        "paymentsId": null
+    },
+    {
+        "id": 2,
+        "userIds": [
+            1
+        ],
+        "classesId": [
+            1,
+            2
+        ],
+        "paymentsId": null
+    },
+    {
+        "id": 3,
+        "userIds": [
+            1
+        ],
+        "classesId": [
+            1,
+            2
+        ],
+        "paymentsId": null
+    },
+    {
+        "id": 4,
+        "userIds": [
+            1
+        ],
+        "classesId": [
+            1,
+            2
+        ],
+        "paymentsId": null
+    }
+]
